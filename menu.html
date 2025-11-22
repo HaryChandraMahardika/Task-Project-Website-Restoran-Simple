@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Menu Restoran</title>
+    <meta
+      name="description"
+      content="Tes warna, grid multiple row, flex, dan hover transition dari Tailwind config Kakaes."
+    />
+
+    <!-- 1) Load Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    
+  </head>
+    <body class="bg-[#fffdf7] text-gray-900">
+      <header>
+        <div class="flex flex-row justify-between sticky top-0 w-full mb-10 p-6 bg-blue-100 shadow-md text-black max-sm:flex-col max-sm:gap-4 max-sm:w-full overflow-x-hidden max-sm:mx-auto max-md:flex-col max-md:gap-4 max-md:w-full max-sm:static">
+            <div class="flex flex-row">
+                <img 
+                src="aset/logo.webp"
+                class="w-10 h-10 rounded-full"
+                />
+                <span class="px-2 uppercase text-[#A62C2B] font-bold text-xl">Pedas Nagih</span>
+            </div>
+            <ul class="flex flex-row justify-center gap-10 text-[#A62C2B] max-sm:flex-col max-sm:gap-4">
+                        <li class="hover:text-[#f6464b] cursor-pointer"><a href="website.html">Home</a></li>
+                        <li class="hover:text-[#f6464b] cursor-pointer">About</li>
+                        <li class="hover:text-[#f6464b] cursor-pointer"><a href="menu.html">Menu</a></li>
+                        <li class="hover:text-[#f6464b] cursor-pointer">Reservation</li>
+                        <li class="hover:text-[#f6464b] cursor-pointer">Contact Us</li>
+                    </ul>
+            
+            <div class="flex flex-row gap-4 max-sm:flex-col">
+      <button
+              class="border rounded-xl px-4 py-2 hover:bg-gray-100 transition transform hover:scale-105"
+            > <a href="login.html">
+              Login
+            </button></a>
+      <button class="bg-orange-500 text-white px-4 py-2 rounded-xl hover:bg-orange-600 transition transform hover:scale-105">Sign up</button>
+    </div>
+            
+        </div>
+    </header>
+    <section class="text-black mx-auto gap-y-2 gap-x-2 bg-[#fffdf7]">
+      <div class="text-[80px] text-[#085895] text-shadow-lg text-center mx-auto font-semibold text-shadow-[#0D3B0A] uppercase tracking-wide">
+          Menu
+        </div>
+      <div class="p-4 font-semibold bg-black rounded-lg shadow-md hover:shadow-xl w-full mx-auto max-sm:flex-col max-sm:w-full rounded-lg shadow-md bg-gray-400">
+                <div class="flex flex-row justify-around w-full max-sm:flex-col max-sm:w-full">
+                <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Hidangan Pembuka</span>
+                  </label>
+                </div>
+                <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Ikan Segar</span>
+                  </label>
+              </div>
+              <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Ayam & Bebek</span>
+                  </label>
+              </div>
+              <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Sapi</span>
+                  </label>
+                </div>
+                <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Seafood</span>
+                  </label>
+                </div>
+                <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Nasi dan Mie</span>
+                  </label>
+                </div>
+                <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Sayur dan Sup</span>
+                  </label>
+                </div>
+                <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Sambal dan Lalapan</span>
+                  </label>
+                </div>
+                <div class="flex flex-row justify-between px-3 mb-5">
+                  <label class="inline-flex items-center space-x-2">
+                    <input type="checkbox"
+                           class="w-4 h-4 text-kakaes-brown border-gray-300 rounded focus:ring-kakaes-gold"/>
+                    <span class="text-md text-kakaes-brown">Minuman</span>
+                  </label>
+                </div>
+                
+      </div>
+        </div>
+      <div class="mt-10">
+        <h2 class="text-center text-bold text-3xl text-black font-semibold">Hidangan Pembuka</h2>
+        <div class="grid grid-cols-3 gap-2 text-center mx-auto max-sm:grid-cols-1 max-sm:w-full">
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/cilok.webp"
+            class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+            <h3 class="text-lg font-semibold text-center text-black mt-4">Cilok</h3>
+            <p class="text-sm text-gray-700 text-center mt-2">Dibuat dari paduan tepung tapioka...</p>
+            </div>
+
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/lumpia.jpg" 
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Lumpia Udang Goreng</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Lumpia goreng dengan kulit kembang tahu, berisi udang, jamur, bengkoang, dan wansui.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/bakso-udang-goreng.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Bakso Udang Goreng</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Bola bola bakso udang disajikan dengan sambal bakso.</p>
+          </div>
+          
+        </div>
+      </div>
+      <div class="mt-8">
+        <h2 class="text-center text-bold text-3xl text-black font-semibold">Ikan Segar</h2>
+        <div class="grid grid-cols-3 gap-2 text-center mx-auto max-sm:grid-cols-1 max-sm:w-full">
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/gurami-asam.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Gurame Asam Manis</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Gurame fillet segar berempah, digoreng renyah dan dibaluri saus asam manis segar.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/gurame-bakar.webp"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Gurame Bakar</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Gurame segar dibalur bumbu spesial, dibakar dan disajikan dengan sambal kecap.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/gulai-baung.webp"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Gulai Kepala Baung</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Gulai kepala baung dengan bumbu dan resep khas.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/nila-bakar.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Nila Bakar</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Nila segar dibalur bumbu spesial, dibakar dan disajikan dengan sambal kecap.</p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8">
+        <h2 class="text-center text-bold text-3xl text-black font-semibold">Ayam & Bebek</h2>
+        <div class="grid grid-cols-3 gap-2 text-center mx-auto max-sm:grid-cols-1 max-sm:w-full">
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/ayam-kremes.jpeg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Ayam Goreng Kremes</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Ayam kampung digoreng dengan bumbu gurih disajikan dengan kremes dan sambal penyet.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/rica-bebek.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Rica Rica Bebek</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Bebek yang diolah dengan bumbu rica-rica pedas khas.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/Oseng-Mercon-Ayam-1300668977.webp"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Oseng Mercon Ayam Kampung</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Ayam kampung yang diolah dengan bumbu pedas khas.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/ayam-bakar.webp"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Ayam Bakar</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Ayam kampung dibalur bumbu spesial, dibakar dan disajikan dengan sambal kecap.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/opor-ayam.webp"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Opor Ayam</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Opor ayam dengan kuah susu yang creamy.</p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8">
+        <h2 class="text-center text-bold text-3xl text-black font-semibold">Sapi</h2>
+        <div class="grid grid-cols-3 gap-2 text-center mx-auto max-sm:grid-cols-1 max-sm:w-full">
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/oseng-mercon.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Oseng Mercon Daging Sapi</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Potongan daging sapi yang diolah dengan bumbu pedas khas.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/rendang.webp"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Rendang Sapi</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Rendang sapi dengan bumbu padang khas.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/dendeng.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Dendeng Batokok</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Olahan daging sapi khas padang.</p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-8">
+        <h2 class="text-center text-bold text-3xl text-black font-semibold">Seafood</h2>
+        <div class="grid grid-cols-3 gap-2 text-center mx-auto max-sm:grid-cols-1 max-sm:w-full">
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/kepiting-lada.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Kepiting Lada Hitam</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Kepiting jantan dibakar dengan bumbu lada hitam pedas gurih.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/udang-kremes.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Udang Kremes</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Udang goreng kremes gurih dan garing.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/cumi.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Cumi Saus Padang</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Olahan cumi yang dimasak dengan saus padang pedas gurih.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-8 mb-6">
+        <h2 class="text-center text-bold text-3xl text-black font-semibold">Nasi & Mie</h2>
+        <div class="grid grid-cols-3 gap-2 text-center mx-auto max-sm:grid-cols-1 max-sm:w-full">
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/nasgor.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Nasi Goreng Spesial</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Nasi goreng spesial dengan udang, telur dan disajikan dengan ayam goreng, acar dan emping.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/liwet.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Nasi Liwet Sunda</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Nasi liwet dimasak dengan ikan teri petai, dan cabe rawit disajikan dalam kastrol dan sambal penyet.</p>
+          </div>
+          <div class="text-center p-6 w-full max-sm:w-full transition transform hover:scale-105 hover:shadow-xl duration-300">
+            <img src="aset/Mie_Bangladesh.jpg"
+          class="h-[50vh] w-[50vw] object-cover rounded-lg mx-auto mt-4 max-sm:w-full max-sm:h-40"/>
+          <h3 class="text-lg font-semibold text-center text-black mt-4">Mie Bangladesh</h3>
+          <p class="text-sm text-gray-700 text-center mt-2">Mi instan yang disajikan dengan kuah kental, dan dilengkapi dengan telur setengah matang dan daging ayam.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-gray-900 text-white py-16">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+    <div>
+      <h3 class="text-xl font-bold mb-3 text-[#A62C2B]">Pedas Nagih</h3>
+      <p class="text-gray-400 text-sm">
+        Rasakan sensasi pedas yang bikin kamu ketagihan.
+      </p>
+          
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-3">Helpful Links</h4>
+      <ul class="space-y-2 text-gray-400">
+        <li>Order Food</li>
+        <li>Reservation</li>
+        <li>Our Menu</li>
+        <li>Offers</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-xl font-bold mb-3">Alamat</h4>
+      <p class="text-gray-400 text-sm">Jl. Letjen Suprapto No.60B, Ngampilan, Kota Yogyakarta, DIY</p>
+
+      <div>
+      <h4 class="text-xl font-bold mb-3">Jam Operasional</h4>
+      <p class="text-gray-400 text-sm">Setiap Hari: 10:00 - 22:00 WIB</p>
+    </div>
+
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-3">Contact Us</h4>
+      <ul class="space-y-1 text-gray-400 text-sm mb-2">
+        <li>pedasnagih@mail.com</li>
+        <li>0274-12345678</li>
+      </ul>
+      <div class="font-semibold mb-3">
+            Social Media
+          </div>
+          <div class="flex flex-row max-auto justify-center gap-4 mt-4">
+            <div>
+                <img src="aset/instagram.png"
+                class="w-8 h-8 rounded-full mx-2 cursor-pointer hover:scale-110 transition transform animate-bounce"
+                />
+            </div>
+            <div>
+                <img src="aset/Facebook.png"
+                class="w-8 h-8 rounded-full mx-2 cursor-pointer hover:scale-110 transition transform animate-bounce"
+                />
+            </div>
+            <div>
+                <img src="aset/tik-tok-logo_578229-290.avif"
+                class="w-8 h-8 rounded-full mx-2 cursor-pointer hover:scale-110 transition transform animate-bounce"
+                />
+            </div>
+            <div>
+                <img src="aset/x.avif"
+                class="w-8 h-8 rounded-full mx-2 cursor-pointer hover:scale-110 transition transform animate-bounce"
+                />
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+    <!-- Bagian Footer -->
+    <footer>
+        <div class="text-white bg-black mx-auto p-6 text-center max-sm:w-full max-sm:mx-auto max-sm:flex-col max-sm:gap-y-4 max-sm:text-center">
+            <div>&copy; Pedas Nagih 2025. All rights reserved.</div>
+            <div
+        </div>
+    </footer>
+</body>
+</html>

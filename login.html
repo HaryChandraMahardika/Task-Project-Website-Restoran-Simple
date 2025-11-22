@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white font-sans">
+
+  <!-- Header -->
+   <header>
+        <div class="absolute top-4 left-4 z-10">
+            <div class="flex flex-row relative">
+                <img 
+                src="aset/logo.webp"
+                class="w-10 h-10 rounded-full"
+                />
+                <a href="website.html"><span class="px-2 uppercase text-[#A62C2B] font-bold text-xl text-center">Pedas Nagih</span></a>
+            </div>
+        </div>
+    </header>
+    <div class="bg-none sm:bg-[url('https://assets-a1.kompasiana.com/items/album/2019/01/02/ide-desain-interior-restoran-kontemporer-bergaya-bali-5c2c67ba43322f77042084d9.jpg')] sm:bg-cover sm:bg-center flex items-center min-h-screen justify-center px-4">
+
+    <div class="bg-black bg-opacity-80 w-full max-w-md p-8 rounded shadow-lg place-items-center">
+    <form id="loginForm" class="space-y-4">
+      <div class="text-bold text-center">
+        <h2 class="text-2xl mb-3">Welcome Back</h2>
+        <h2>Login</h2>
+      </div>
+        <input type="email" id="email" placeholder="Email atau nomor telepon" class="w-full p-3 rounded bg-gray-800 text-white placeholder-gray-400"/>
+        <input type="password" id="password" placeholder="Kata sandi" class="w-full p-3 rounded bg-gray-800 text-white placeholder-gray-400"/>
+        <button class="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded">Masuk</button>
+      </form>
+
+
+      <!-- Bantuan -->
+      <div class="flex flex-row justify-between mt-6 text-sm gap-x-8 text-gray-400 max-sm:flex-col max-sm:gap-4 max-sm:text-left max-sm:items-left">
+        <label class="px-4">
+          <input type="checkbox" class="form-checkbox bg-gray-700 text-left" />
+          <span>Ingat saya</span>
+        </label>
+        <a href="#" class="hover:underline">Lupa Password?</a>
+      </div>
+
+      <!-- Daftar -->
+      <div class="mt-8 text-center text-sm text-gray-400">
+        <p>Belum jadi member? <a href="#" class="text-white hover:underline">Daftar sekarang</a>.</p>
+      </div>
+
+      <p class="mt-6 text-xs text-gray-500 text-center">Halaman ini dilindungi oleh Google reCAPTCHA untuk memastikan Anda bukan bot.</p>
+    </div>
+  </div>
+  <section class="bg-gray-900 text-white py-16">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+    <div>
+      <h3 class="text-xl font-bold mb-3 text-[#A62C2B]">Pedas Nagih</h3>
+      <p class="text-gray-400 text-sm">
+        Rasakan sensasi pedas yang bikin kamu ketagihan.
+      </p>
+          
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-3">Helpful Links</h4>
+      <ul class="space-y-2 text-gray-400">
+        <li>Order Food</li>
+        <li>Reservation</li>
+        <li>Our Menu</li>
+        <li>Offers</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-xl font-bold mb-3">Alamat</h4>
+      <p class="text-gray-400 text-sm">Jl. Letjen Suprapto No.60B, Ngampilan, Kota Yogyakarta, DIY</p>
+
+      <div>
+      <h4 class="text-xl font-bold mb-3">Jam Operasional</h4>
+      <p class="text-gray-400 text-sm">Setiap Hari: 10:00 - 22:00 WIB</p>
+    </div>
+
+    </div>
+
+    <div>
+      <h4 class="font-semibold mb-3">Contact Us</h4>
+      <ul class="space-y-1 text-gray-400 text-sm mb-2">
+        <li>pedasnagih@mail.com</li>
+        <li>0274-12345678</li>
+      </ul>
+      <div class="font-semibold mb-3">
+            Social Media
+          </div>
+          <div class="flex flex-row max-auto justify-center gap-4 mt-4">
+            <div>
+                <img src="aset/instagram.png"
+                class="w-8 h-8 rounded-full mx-2 cursor-pointer hover:scale-110 transition transform animate-bounce"
+                />
+            </div>
+            <div>
+                <img src="aset/Facebook.png"
+                class="w-8 h-8 rounded-full mx-2 cursor-pointer hover:scale-110 transition transform animate-bounce"
+                />
+            </div>
+            <div>
+                <img src="aset/tik-tok-logo_578229-290.avif"
+                class="w-8 h-8 rounded-full mx-2 cursor-pointer hover:scale-110 transition transform animate-bounce"
+                />
+            </div>
+            <div>
+                <img src="aset/x.avif"
+                class="w-8 h-8 rounded-full mx-2 cursor-pointer hover:scale-110 transition transform animate-bounce"
+                />
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Bagian Footer -->
+    <footer>
+        <div class="text-white mx-auto p-6 text-center max-sm:w-full max-sm:mx-auto max-sm:flex-col max-sm:gap-y-4 max-sm:text-center">
+            <div>&copy; Pedas Nagih 2025. All rights reserved.</div>
+            <div
+        </div>
+    </footer>
+    <script>
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+
+    if (!email || !password) {
+      alert("Login gagal: Email dan kata sandi wajib diisi.");
+      return;
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(email)) {
+      alert("Format email tidak valid.");
+      return;
+    }
+
+    alert("Login berhasil! Selamat datang kembali.");
+  });
+</script>
+  </body>
+</html>
